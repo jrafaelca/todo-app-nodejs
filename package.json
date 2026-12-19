@@ -4,9 +4,12 @@
   "description": "A simple To Do CLI app",
   "main": "src/index.js",
   "scripts": {
-    "start": "node src/index.js",
+    "start": "node src/server.js",
     "test": "echo \"No tests yet\" && exit 0"
   },
   "author": "jrafaelca",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
