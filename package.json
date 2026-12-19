@@ -1,0 +1,12 @@
+{
+  "name": "todo-app-nodejs",
+  "version": "1.0.0",
+  "description": "A simple To Do CLI app",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "author": "jrafaelca",
+  "license": "MIT"
+}
